@@ -8,6 +8,39 @@ The testing was performed based on the provided functional specification using P
 
 --------------------------------------------------------------------------------------
 
+## Key Highlights
+
+✔ Created comprehensive Test Plan
+✔ Designed 20 Test Scenarios
+✔ Performed REST API Testing using Postman
+✔ Reported 2 functional defects
+✔ Created reusable Postman Collection
+✔ Documented testing process
+
+--------------------------------------------------------------------------------------
+
+## Tools
+
+- Postman
+- REST API
+- Markdown
+- Git
+- GitHub
+
+--------------------------------------------------------------------------------------
+
+## Skills Demonstrated
+
+- Manual Testing
+- API Testing
+- Test Planning
+- Test Case Design
+- Bug Reporting
+- Regression Testing
+- Functional Testing
+
+--------------------------------------------------------------------------------------
+
 ## Repository Contents
 
 Test Plan.md -> Testing objective, scope testing, risk management, deliverable, test summary and recommendation
