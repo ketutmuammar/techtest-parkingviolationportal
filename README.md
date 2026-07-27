@@ -1,8 +1,8 @@
-# Parking Violation Portal - QA Technical Test
+# QA Portfolio – Parking Violation Portal
 
 ## Overview
 
-This repository contains my submission for the QA Engineer technical test
+End-to-end Quality Assurance project demonstrating manual testing, API testing, test planning, and defect reporting for a Parking Violation Management System.
 
 The testing was performed based on the provided functional specification using Postman
 
